@@ -12,6 +12,9 @@ Details will be updated soon.
     - [Graham et al. 2018](https://ui.adsabs.harvard.edu/abs/2018AJ....155....1G/abstract)
     - [Graham et al. 2020](https://ui.adsabs.harvard.edu/abs/2021AAS...23751006G/abstract)
 
+- observing strategy on cosmological constraints
+    - [Michelle et al. 2022](https://ui.adsabs.harvard.edu/abs/2022ApJS..259...58L/abstract)
+
 ### Euclid
 
 - cosmological probes prediction

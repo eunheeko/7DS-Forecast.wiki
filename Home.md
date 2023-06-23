@@ -8,3 +8,9 @@ The 7-Dimensional Sky Survey is one of the main projects by [GW Universe](https:
 ## LSST
 ## Euclid
 ## SPHEREx
+
+# Medium/Narrow band surveys
+## miniJPAS
+## MUSYC
+## NEWFIRM
+## COMBO-17

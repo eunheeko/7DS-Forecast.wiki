@@ -1,7 +1,7 @@
-<h1><a href=“https://github.com/eunheeko/7DS-Forecast.wiki">Home</a></h1>
+<h1><a href=“https://github.com/eunheeko/7DS-Forecast/wiki">Home</a></h1>
 
-<h1>7DT</h1>
-<h1>7DS</h1>
+<h1><a href=“https://github.com/eunheeko/7DS-Forecast/wiki/7DT”>7DT</a></h1>
+<h1><a href=“https://github.com/eunheeko/7DS-Forecast/wiki/7DS”>7DS</a></h1>
 <details>
 <summary>
 blah

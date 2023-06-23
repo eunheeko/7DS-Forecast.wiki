@@ -19,6 +19,7 @@ Details will be updated soon.
 
 - cosmological probes prediction
     - [EC 2020](https://ui.adsabs.harvard.edu/abs/2020A%26A...642A.191E/abstract) (photo-z modeling)
+    - [EC 2020](https://ui.adsabs.harvard.edu/abs/2020A%26A...643A..70T/abstract) (clustering & weak lensing)
 - [overview](https://arxiv.org/abs/1110.3193)
 
 

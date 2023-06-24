@@ -14,6 +14,12 @@ Details will be updated soon.
 
 - observing strategy on cosmological constraints
     - [Michelle et al. 2022](https://ui.adsabs.harvard.edu/abs/2022ApJS..259...58L/abstract)
+- survey website
+    - [Survey strategy](https://www.lsst.org/scientists/survey-design)
+    - [Science book(intro)](https://www.lsst.org/sites/default/files/docs/sciencebook/SB_1.pdf)
+    - [Key numbers](https://www.lsst.org/scientists/keynumbers)
+        - Sky coverage 2,000 squared degrees
+        - 20B galaxies
 
 ### Euclid
 
@@ -24,12 +30,21 @@ Details will be updated soon.
 
 
 ### SPHEREx
-
+- [white paper](https://arxiv.org/pdf/1412.4872.pdf)
+    - 1.4 billion galaxies will be detected (from Table IV).
+    - 25,000 clusters
+- [overview - science & synergy](https://arxiv.org/pdf/1805.05489.pdf)
+    - deep field: 2 pole regions ~ 100 $deg^{2}$
+    - all-sky: 30940 $deg^{2}$
+- [Zemcov et al. 22](https://ui.adsabs.harvard.edu/abs/2018AAS...23135424Z/abstract)
+    - EBL(extragalactic background light) prediction
+    - See Figure 1 & Table 1
+    - ***SPHEREx recently modified its design to have 102 frequency channels covering the same wavelength range. As this has a negligible impact on our results, we use their 96 channel configuration with published sensitivity forecasts for this work.***
 ### VIKINGS
 - [DR4 Release paper](https://www.eso.org/rm/api/v1/public/releaseDescriptions/135)
     - Covering a final area of 1350 squared degrees
     - a total of 94,819,861 sources (including low-reliability single-band detections)
-    - Z(21.4), Y(20.6), J(20.1), H(19.0), Ks(18.6)
+    - 5-sigma detection limit: Z(21.4), Y(20.6), J(20.1), H(19.0), Ks(18.6)
 
 ## Medium/Narrow band surveys
 ### miniJPAS
@@ -44,4 +59,5 @@ Details will be updated soon.
 
 ## Misc
 
-- [LSST self contribution](https://github.com/LSST-nonproject/sims_maf_contrib/tree/f311e149c5a2802fc29388f8ac1ce1e7e468b6da)
+- [LSST self contribution github](https://github.com/LSST-nonproject/sims_maf_contrib/tree/f311e149c5a2802fc29388f8ac1ce1e7e468b6da)
+- [SPHEREx github](https://github.com/SPHEREx)

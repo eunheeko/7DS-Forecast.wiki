@@ -1,5 +1,10 @@
 ## Science cases
-### 1. cluster-finding
+### AGN
+- [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
+
+### Galaxy Cluster Catalogs
+
+
 
 ## Prediction results
 Details will be updated soon.
@@ -33,7 +38,9 @@ Details will be updated soon.
 - [white paper](https://arxiv.org/pdf/1412.4872.pdf)
     - 1.4 billion galaxies will be detected (from Table IV).
     - 25,000 clusters
-- [overview - science & synergy](https://arxiv.org/pdf/1805.05489.pdf)
+- [overview1](https://arxiv.org/abs/1606.07039)
+    - 
+- [overview2 - science & synergy](https://arxiv.org/pdf/1805.05489.pdf)
     - deep field: 2 pole regions ~ 100 $deg^{2}$
     - all-sky: 30940 $deg^{2}$
 - [Zemcov et al. 22](https://ui.adsabs.harvard.edu/abs/2018AAS...23135424Z/abstract)

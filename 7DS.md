@@ -1,8 +1,6 @@
-
-
 ## Prediction results
 Details will be updated soon.
-- photo-z metrics
+- photo-z estimates that will be observed in 7DS and synergy with other upcoming surveys
 - galaxy survey metrics
 
 ## Prediction Study in other surveys
@@ -41,6 +39,7 @@ Details will be updated soon.
     - EBL(extragalactic background light) prediction
     - See Figure 1 & Table 1
     - ***SPHEREx recently modified its design to have 102 frequency channels covering the same wavelength range. As this has a negligible impact on our results, we use their 96 channel configuration with published sensitivity forecasts for this work.***
+
 ### VIKINGS
 - [DR4 Release paper](https://www.eso.org/rm/api/v1/public/releaseDescriptions/135)
     - Covering a final area of 1350 squared degrees

@@ -1,9 +1,3 @@
-## Science cases
-### AGN
-- [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
-
-### Galaxy Cluster Catalogs
-
 
 
 ## Prediction results
@@ -64,7 +58,15 @@ Details will be updated soon.
 
 ### COMBO-17
 
-## Misc
+## Science cases
+### AGN
+- [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
+
+### Galaxy Cluster Catalogs
+
+
+
+## Miscellaneous
 
 - [LSST self contribution github](https://github.com/LSST-nonproject/sims_maf_contrib/tree/f311e149c5a2802fc29388f8ac1ce1e7e468b6da)
 - [SPHEREx github](https://github.com/SPHEREx)

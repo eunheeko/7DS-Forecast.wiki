@@ -1,9 +1,30 @@
-## Prediction results
+# List
+- [Science Cases](#-Science-Cases)
+- [7DS Forecast](#-7DS-Forecast)
+- [Synergy with Other Surveys](#-Synergy-with-Other-Surveys)
+    - [LSST](#-LSST)
+    - [Euclid](#-Euclid)
+    - [SPHEREx](#-SPHEREx)
+    - [VIKINGS](#-VIKINGS)
+- [Previous Surveys](#-Previous-Surveys)
+- [Miscellaneous](#-Miscellaneous)
+
+---
+
+## Science Cases
+### AGN
+- [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
+
+### Galaxy Cluster Catalogs
+
+---
+
+## 7DS Forecast
 Details will be updated soon.
 - photo-z estimates that will be observed in 7DS and synergy with other upcoming surveys
 - galaxy survey metrics
 
-## Prediction Study in other surveys
+## Synergy with Other Surveys
 ### LSST
 - photometric redshift prediction
     - [Graham et al. 2018](https://ui.adsabs.harvard.edu/abs/2018AJ....155....1G/abstract)
@@ -46,7 +67,9 @@ Details will be updated soon.
     - a total of 94,819,861 sources (including low-reliability single-band detections)
     - 5-sigma detection limit: Z(21.4), Y(20.6), J(20.1), H(19.0), Ks(18.6)
 
-## Medium/Narrow band surveys
+---
+
+## Previous Surveys
 ### miniJPAS
 - [JPAS overview](https://ui.adsabs.harvard.edu/abs/2014arXiv1403.5237B/abstract)
 
@@ -57,13 +80,7 @@ Details will be updated soon.
 
 ### COMBO-17
 
-## Science cases
-### AGN
-- [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
-
-### Galaxy Cluster Catalogs
-
-
+---
 
 ## Miscellaneous
 

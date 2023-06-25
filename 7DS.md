@@ -17,6 +17,9 @@
 
 ### Galaxy Cluster Catalogs
 
+#### All-sky galaxy cluster catalogs
+
+
 ---
 
 ## 7DS Forecast
@@ -57,6 +60,7 @@ Details will be updated soon.
 - cosmological probes prediction
     - [EC 2020](https://ui.adsabs.harvard.edu/abs/2020A%26A...642A.191E/abstract) (photo-z modeling)
     - [EC 2020](https://ui.adsabs.harvard.edu/abs/2020A%26A...643A..70T/abstract) (clustering & weak lensing)
+    - [Sartoris et al. 2015](https://ui.adsabs.harvard.edu/abs/2016MNRAS.459.1764S/abstract) (galaxy cluster)
 - [overview](https://arxiv.org/abs/1110.3193)
 
 

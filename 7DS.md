@@ -24,6 +24,19 @@ Details will be updated soon.
 - photo-z estimates that will be observed in 7DS and synergy with other upcoming surveys
 - galaxy survey metrics
 
+### Photometric redshift
+#### Brief history on photometric redshift
+- Original idea from [Baum 1962](https://adsabs.harvard.edu/full/1962IAUS...15..390B) was to the measure of redshifts for elliptical galaxies in distant clusters
+- [Bolzonella et al. 2000](https://adsabs.harvard.edu/full/2000A%26A...363..476B)
+    - Review for SED fitting methods / `hyper-z`
+    - Section 4: Influence of the different parameters on zphot accuracy - `Templates`, `Age of stellar population`, `Cosmology`, `Reddening`, `Metalicity`, `IMF`, `Emission lines`
+    - Section 5: Deep pencil beam surveys vs. Shallow wide-field survey
+    - See Figure 1 for schematic view
+- [Photo-z as a special case of SED fitting, Walter et al. 2010](https://ui.adsabs.harvard.edu/abs/2011Ap%26SS.331....1W/abstract)
+    - SED fitting overview
+    - an unified framework for photo-z and physical parameters from SED fitting
+
+
 ## Synergy with Other Surveys
 ### LSST
 - photometric redshift prediction
@@ -73,12 +86,20 @@ Details will be updated soon.
 ### miniJPAS
 - [JPAS overview](https://ui.adsabs.harvard.edu/abs/2014arXiv1403.5237B/abstract)
 
+### SHARDS
+- [SHARDS paper](https://www.google.com/search?client=safari&rls=en&q=SHARDS%3A+AN+OPTICAL+SPECTRO-PHOTOMETRIC+SURVEY+OF+DISTANT+GALAXIES&ie=UTF-8&oe=UTF-8)
+- Survey for High-z Absorption Red and Dead Sources (SHARDS), an ultra-deep optical spectro-photometric survey of the GOODS-N field covering 130 $arcmin^{2}$ at wavelengths between 500 and 950 nm with 24 contiguous medium-band filters (providing a spectral resolution R∼50)
+- 10.4m Gran Telescopio Canarias (GTC), AB magnitude of 26.5 (at least at a 3σ level) with sub-arcsec seeing in all bands
 
 ### MUSYC
 
 ### NEWFIRM
 
 ### COMBO-17
+
+### COSMOS-30
+- [Photo-z, Ilbert et al. 2009](https://ui.adsabs.harvard.edu/abs/2009ApJ...690.1236I/abstract)
+
 
 ---
 

@@ -12,12 +12,26 @@
 ---
 
 ## Science Cases
+### Transient Search & Follow-up
+- Prediction study for identification and classification of KN
+    - [github](https://github.com/SilverRon/7DT-SED-Classifier), under construction
+
 ### AGN
 - [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
 
 ### Galaxy Cluster Catalogs
 
 #### All-sky galaxy cluster catalogs
+- [Galaxy clusters from KiDS DR2](https://ui.adsabs.harvard.edu/abs/2017A%26A...598A.107R/abstract)
+    - 1,858 candidates cluster at $0 < z < 0.7$ over an area of $114 deg^{2}$ from KiDS ESO-DR2
+    - based on galaxy overdensities using Optimal Filtering technique
+- [Galxy clusters from KiDS DR3, Maturi et al. 2018](https://ui.adsabs.harvard.edu/abs/2019MNRAS.485..498M/abstract)
+    - 7,988 candidates cluster at $0.1 < z < 0.8$, S/N > 3.5, purity ~ 95% over an area of $440 deg^{2}$
+    - 24.3, 25.1, 24.9, 23.8 for u, g, r, i
+    - 
+- [Wen et al. 2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.475..343W/abstract)
+    - all sky galaxy cluster catalogs of 2MASS, WISE and SuperCOSMOS
+    - 47,600 cluster from photometric data at $0.025 < z < 0.3$
 
 
 ---
@@ -69,7 +83,6 @@ Details will be updated soon.
     - 1.4 billion galaxies will be detected (from Table IV).
     - 25,000 clusters
 - [overview1](https://arxiv.org/abs/1606.07039)
-    - 
 - [overview2 - science & synergy](https://arxiv.org/pdf/1805.05489.pdf)
     - deep field: 2 pole regions ~ 100 $deg^{2}$
     - all-sky: 30940 $deg^{2}$

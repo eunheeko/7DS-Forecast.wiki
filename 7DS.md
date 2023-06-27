@@ -14,7 +14,7 @@
 ## Science Cases
 ### Transient Search & Follow-up
 - Prediction study for identification and classification of KN
-    - [github](https://github.com/SilverRon/7DT-SED-Classifier), under construction
+    - [Gregory S.H Paek](https://github.com/SilverRon/7DT-SED-Classifier), under construction
 
 ### AGN
 - [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
@@ -91,28 +91,50 @@ Details will be updated soon.
     - See Figure 1 & Table 1
     - ***SPHEREx recently modified its design to have 102 frequency channels covering the same wavelength range. As this has a negligible impact on our results, we use their 96 channel configuration with published sensitivity forecasts for this work.***
 
-### VIKINGS
+### VIKING
 - [DR4 Release paper](https://www.eso.org/rm/api/v1/public/releaseDescriptions/135)
     - Covering a final area of 1350 squared degrees
     - a total of 94,819,861 sources (including low-reliability single-band detections)
     - 5-sigma detection limit: Z(21.4), Y(20.6), J(20.1), H(19.0), Ks(18.6)
+- [Wright et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...632A..34W/abstract)
+    - ugri-band imaging from KiDS and ZYJHK-band imagings from VIKING over 458$deg^{2}$ with $r < 25$
+    - BPZ code for photo-z calculation, 49275030 sources with $\sigma < 0.05$
+    - Section 3.2: Implication of adding VKING data
+    > The statistics as a function of zspec demonstrate that it is the combination of all 9-bands which performs the best across both the full gambit of statistics and the redshift baseline. 
+        - Addition of Z-band: at $z = 0.9$, 4000 $\AA$ break enters the i band
+        - Y-band: at $z > 1$, large reduction of scatters 
+        - J, H, K-band: a reduction of outliers at $0.2 < z < 0.4$ where a color degeneracy populates a cloud.
+
 
 ---
 
 ## Previous Surveys
-### miniJPAS
-- [JPAS overview](https://ui.adsabs.harvard.edu/abs/2014arXiv1403.5237B/abstract)
+### COMBO-17
+- [Wolf et al. 2003](https://ui.adsabs.harvard.edu/abs/2003A%26A...401...73W/abstract)
+    - First 12 medium-band (+ 5 broad bands) surveys over $\sim 1 deg^{2}$
+    - $\sigma_{NMAD} \sim 0.03$ at $0.2 < z < 1.2$
+    - evolution of luminosity function and SED in different spectral types
+
+### MUSYC
+- [Cardamone et al. 2010](https://ui.adsabs.harvard.edu/abs/2010ApJS..189..270C/abstract)
+    - Improved photo-z metrics when compared to COMBO-17
+
+### NEWFIRM
+- [Whitaker et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...735...86W/abstract)
+    - NIR medium band survey, [Van Dokkum et al. 2009](https://ui.adsabs.harvard.edu/abs/2009PASP..121....2V/abstract)
+
 
 ### SHARDS
 - [SHARDS paper](https://www.google.com/search?client=safari&rls=en&q=SHARDS%3A+AN+OPTICAL+SPECTRO-PHOTOMETRIC+SURVEY+OF+DISTANT+GALAXIES&ie=UTF-8&oe=UTF-8)
 - Survey for High-z Absorption Red and Dead Sources (SHARDS), an ultra-deep optical spectro-photometric survey of the GOODS-N field covering 130 $arcmin^{2}$ at wavelengths between 500 and 950 nm with 24 contiguous medium-band filters (providing a spectral resolution R∼50)
 - 10.4m Gran Telescopio Canarias (GTC), AB magnitude of 26.5 (at least at a 3σ level) with sub-arcsec seeing in all bands
 
-### MUSYC
-
-### NEWFIRM
-
-### COMBO-17
+### miniJPAS
+- [JPAS overview](https://ui.adsabs.harvard.edu/abs/2014arXiv1403.5237B/abstract)
+    - [Bonoli et al. 2021](https://ui.adsabs.harvard.edu/abs/2021A%26A...653A..31B/abstract)
+        - miniJPAS Overview
+    - [Hernán-Caballero et al. 2021](https://ui.adsabs.harvard.edu/abs/2021A%26A...654A.101H/abstract)
+        - Photometric redshift catalog from miniJPAS
 
 ### COSMOS-30
 - [Photo-z, Ilbert et al. 2009](https://ui.adsabs.harvard.edu/abs/2009ApJ...690.1236I/abstract)

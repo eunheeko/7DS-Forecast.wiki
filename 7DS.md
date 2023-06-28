@@ -1,21 +1,23 @@
 # List
-- [Scientific Cases](#-Science-Cases)
-    - [Multimessenger Astronomy](#-Multimessenger-Astronomy)
-    - [Supermassive Black Holes and AGN](#-Supermassive-Black-Holes-and-AGN)
-    - [Galaxy Evolution](#-Galaxy-Evolution)
-    - [Cosmology](#-Cosmology)
-    - [Stellar Population](#-Stellar-Poppulation)
-    - [Transients](#-Transients)
-    - [Solar System](#-Solar-System)
-    - [Exoplanet](#-Exoplanet)
-- [7DS Forecast](#-7DS-Forecast)
-- [Synergy with Other Surveys](#-Synergy-with-Other-Surveys)
-    - [LSST](#-LSST)
-    - [Euclid](#-Euclid)
-    - [SPHEREx](#-SPHEREx)
-    - [VIKINGS](#-VIKINGS)
-- [Previous Surveys](#-Previous-Surveys)
-- [Miscellaneous](#-Miscellaneous)
+- [Scientific Cases](#scientific-cases)
+    - [Multimessenger Astronomy](#multimessengaer-astronomy)
+    - [Supermassive Black Holes and AGN](#supermassive-black-holes-and-agn)
+    - [Galaxy Evolution](#galaxy-evolution)
+    - [Cosmology](#cosmology)
+    - [Stellar Population](#stellar-population)
+    - [Transients](#transients)
+    - [Solar System](#solar-system)
+    - [Exoplanet](#exoplanet)
+- [7DS Forecast](#7ds-forecast)
+    - [Photometric Redshifts](#photometric-redshift)
+    - [Physical Parameters](#physical-parameters-from-sed-fitting)
+- [Synergy with Other Surveys](#synergy-with-other-surveys)
+    - [LSST](#lsst)
+    - [Euclid](#euclid)
+    - [SPHEREx](#spherex)
+    - [VIKING](#viking)
+- [Previous Surveys](#previous-surveys)
+- [Miscellaneous](#miscellaneous)
 
 ---
 
@@ -30,10 +32,10 @@ Transient Search & Follow-up
 
 ## Galaxy Evolution
 
-#### Photometric Redshifts
 - Prediction study is under way in this repo.
-#### Galaxy Cluster Catalogs
-##### All-sky galaxy cluster catalogs
+
+### Galaxy Cluster Catalogs
+#### All-sky galaxy cluster catalogs
 - [Galaxy clusters from KiDS DR2](https://ui.adsabs.harvard.edu/abs/2017A%26A...598A.107R/abstract)
     - 1,858 candidates cluster at $0 < z < 0.7$ over an area of $114 deg^{2}$ from KiDS ESO-DR2
     - based on galaxy overdensities using Optimal Filtering technique
@@ -44,10 +46,6 @@ Transient Search & Follow-up
 - [Wen et al. 2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.475..343W/abstract)
     - all sky galaxy cluster catalogs of 2MASS, WISE and SuperCOSMOS
     - 47,600 cluster from photometric data at $0.025 < z < 0.3$
-
-
-### Physical Parameters from SED fitting
-- Prdiction study by S.K. Lee, to be updated
 
 
 ## Cosmology
@@ -70,10 +68,25 @@ Transient Search & Follow-up
 # 7DS Forecast
 Details will be updated soon.
 - photo-z estimates that will be observed in 7DS and synergy with other upcoming surveys
-- galaxy survey metrics
+- large-sky galaxy survey metrics
 
 ## Photometric Redshift
-#### Brief history on photometric redshift
+**7DS Simulator repository will be updated soon.**
+- [X] Filter Transmission Curve Generation
+- [X] Mock data generation
+    - [X] 7DS
+    - [X] SPHEREx
+    - [X] LSST
+    - [X] Euclid
+    - [ ] VIKING
+- [ ] Metrics of photometric redshifts
+- [ ] SED Analysis
+    [ ] photo-z indicators and power of 7DS medium band filter systems
+- [ ] Astrophysical and Cosmological constraints by 7DS
+    - [ ] # of sources
+    - [ ] Fisher Matrix
+
+### Brief history on photometric redshift
 - Original idea from [Baum 1962](https://adsabs.harvard.edu/full/1962IAUS...15..390B) was to the measure of redshifts for elliptical galaxies in distant clusters
 - [Bolzonella et al. 2000](https://adsabs.harvard.edu/full/2000A%26A...363..476B)
     - Review for SED fitting methods / `hyper-z`
@@ -84,8 +97,11 @@ Details will be updated soon.
     - SED fitting overview
     - an unified framework for photo-z and physical parameters from SED fitting
 
-#### Model SEDs
+### Model SEDs
 - [Saito et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494..199S/abstract)
+
+## Physical Parameters from SED fitting
+- Prdiction study by S.K. Lee, to be updated
 
 
 # Synergy with Other Surveys
@@ -143,6 +159,8 @@ Details will be updated soon.
 ---
 
 # Previous Surveys
+Previous sky surveys with medium/narrow bandwidth systems
+
 ## COMBO-17
 - [Wolf et al. 2003](https://ui.adsabs.harvard.edu/abs/2003A%26A...401...73W/abstract)
     - First 12 medium-band (+ 5 broad bands) surveys over $\sim 1 deg^{2}$
@@ -177,6 +195,9 @@ Details will be updated soon.
 ---
 
 # Miscellaneous
-
+## Archive
+- [LSST github](https://github.com/lsst)
+- [LSST Data Management github](https://github.com/lsst-dm)
+- [LSST + DES Collaboration github](https://github.com/LSSTDESC)
 - [LSST self contribution github](https://github.com/LSST-nonproject/sims_maf_contrib/tree/f311e149c5a2802fc29388f8ac1ce1e7e468b6da)
 - [SPHEREx github](https://github.com/SPHEREx)

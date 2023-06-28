@@ -19,16 +19,16 @@
 
 ---
 
-## Scientific Cases
-### Multimessengaer Astronomy
+# Scientific Cases
+## Multimessengaer Astronomy
 Transient Search & Follow-up
 - Prediction study for identification and classification of KN
     - [Gregory S.H Paek](https://github.com/SilverRon/7DT-SED-Classifier), under construction
 
-### Supermassive Black Holes and AGN
+## Supermassive Black Holes and AGN
 - [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
 
-### Galaxy Evolution
+## Galaxy Evolution
 
 #### Photometric Redshifts
 - Prediction study is under way in this repo.
@@ -46,33 +46,33 @@ Transient Search & Follow-up
     - 47,600 cluster from photometric data at $0.025 < z < 0.3$
 
 
-#### Physical Parameters from SED fitting
+### Physical Parameters from SED fitting
 - Prdiction study by S.K. Lee, to be updated
 
 
-### Cosmology
+## Cosmology
 - To be updated
 
-### Stellar Population
+## Stellar Population
 - To be updated
 
-### Transients
+## Transients
 - To be updated
 
-### Solar System
+## Solar System
 - To be updated
 
-### Exoplanet
+## Exoplanet
 - To be updated
 
 ---
 
-## 7DS Forecast
+# 7DS Forecast
 Details will be updated soon.
 - photo-z estimates that will be observed in 7DS and synergy with other upcoming surveys
 - galaxy survey metrics
 
-### Photometric Redshift
+## Photometric Redshift
 #### Brief history on photometric redshift
 - Original idea from [Baum 1962](https://adsabs.harvard.edu/full/1962IAUS...15..390B) was to the measure of redshifts for elliptical galaxies in distant clusters
 - [Bolzonella et al. 2000](https://adsabs.harvard.edu/full/2000A%26A...363..476B)
@@ -88,8 +88,8 @@ Details will be updated soon.
 - [Saito et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494..199S/abstract)
 
 
-## Synergy with Other Surveys
-### LSST
+# Synergy with Other Surveys
+## LSST
 - photometric redshift prediction
     - [Graham et al. 2018](https://ui.adsabs.harvard.edu/abs/2018AJ....155....1G/abstract)
     - [Graham et al. 2020](https://ui.adsabs.harvard.edu/abs/2021AAS...23751006G/abstract)
@@ -103,7 +103,7 @@ Details will be updated soon.
         - Sky coverage 2,000 squared degrees
         - 20B galaxies
 
-### Euclid
+## Euclid
 
 - cosmological probes prediction
     - [EC 2020](https://ui.adsabs.harvard.edu/abs/2020A%26A...642A.191E/abstract) (photo-z modeling)
@@ -112,7 +112,7 @@ Details will be updated soon.
 - [overview](https://arxiv.org/abs/1110.3193)
 
 
-### SPHEREx
+## SPHEREx
 - [white paper](https://arxiv.org/pdf/1412.4872.pdf)
     - 1.4 billion galaxies will be detected (from Table IV).
     - 25,000 clusters
@@ -125,7 +125,7 @@ Details will be updated soon.
     - See Figure 1 & Table 1
     - ***SPHEREx recently modified its design to have 102 frequency channels covering the same wavelength range. As this has a negligible impact on our results, we use their 96 channel configuration with published sensitivity forecasts for this work.***
 
-### VIKING
+## VIKING
 - [DR4 Release paper](https://www.eso.org/rm/api/v1/public/releaseDescriptions/135)
     - Covering a final area of 1350 squared degrees
     - a total of 94,819,861 sources (including low-reliability single-band detections)
@@ -142,41 +142,41 @@ Details will be updated soon.
 
 ---
 
-## Previous Surveys
-### COMBO-17
+# Previous Surveys
+## COMBO-17
 - [Wolf et al. 2003](https://ui.adsabs.harvard.edu/abs/2003A%26A...401...73W/abstract)
     - First 12 medium-band (+ 5 broad bands) surveys over $\sim 1 deg^{2}$
     - $\sigma_{NMAD} \sim 0.03$ at $0.2 < z < 1.2$
     - evolution of luminosity function and SED in different spectral types
 
-### MUSYC
+## MUSYC
 - [Cardamone et al. 2010](https://ui.adsabs.harvard.edu/abs/2010ApJS..189..270C/abstract)
     - Improved photo-z metrics when compared to COMBO-17
 
-### NEWFIRM
+## NEWFIRM
 - [Whitaker et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...735...86W/abstract)
     - NIR medium band survey, [Van Dokkum et al. 2009](https://ui.adsabs.harvard.edu/abs/2009PASP..121....2V/abstract)
 
 
-### SHARDS
+## SHARDS
 - [SHARDS paper](https://www.google.com/search?client=safari&rls=en&q=SHARDS%3A+AN+OPTICAL+SPECTRO-PHOTOMETRIC+SURVEY+OF+DISTANT+GALAXIES&ie=UTF-8&oe=UTF-8)
 - Survey for High-z Absorption Red and Dead Sources (SHARDS), an ultra-deep optical spectro-photometric survey of the GOODS-N field covering 130 $arcmin^{2}$ at wavelengths between 500 and 950 nm with 24 contiguous medium-band filters (providing a spectral resolution R∼50)
 - 10.4m Gran Telescopio Canarias (GTC), AB magnitude of 26.5 (at least at a 3σ level) with sub-arcsec seeing in all bands
 
-### miniJPAS
+## miniJPAS
 - [JPAS overview](https://ui.adsabs.harvard.edu/abs/2014arXiv1403.5237B/abstract)
     - [Bonoli et al. 2021](https://ui.adsabs.harvard.edu/abs/2021A%26A...653A..31B/abstract)
         - miniJPAS Overview
     - [Hernán-Caballero et al. 2021](https://ui.adsabs.harvard.edu/abs/2021A%26A...654A.101H/abstract)
         - Photometric redshift catalog from miniJPAS
 
-### COSMOS-30
+## COSMOS-30
 - [Photo-z, Ilbert et al. 2009](https://ui.adsabs.harvard.edu/abs/2009ApJ...690.1236I/abstract)
 
 
 ---
 
-## Miscellaneous
+# Miscellaneous
 
 - [LSST self contribution github](https://github.com/LSST-nonproject/sims_maf_contrib/tree/f311e149c5a2802fc29388f8ac1ce1e7e468b6da)
 - [SPHEREx github](https://github.com/SPHEREx)

@@ -1,5 +1,13 @@
 # List
-- [Science Cases](#-Science-Cases)
+- [Scientific Cases](#-Science-Cases)
+    - [Multimessenger Astronomy](#-Multimessenger-Astronomy)
+    - [Supermassive Black Holes and AGN](#-Supermassive-Black-Holes-and-AGN)
+    - [Galaxy Evolution](#-Galaxy-Evolution)
+    - [Cosmology](#-Cosmology)
+    - [Stellar Population](#-Stellar-Poppulation)
+    - [Transients](#-Transients)
+    - [Solar System](#-Solar-System)
+    - [Exoplanet](#-Exoplanet)
 - [7DS Forecast](#-7DS-Forecast)
 - [Synergy with Other Surveys](#-Synergy-with-Other-Surveys)
     - [LSST](#-LSST)
@@ -11,17 +19,21 @@
 
 ---
 
-## Science Cases
-### Transient Search & Follow-up
+## Scientific Cases
+### Multimessengaer Astronomy
+Transient Search & Follow-up
 - Prediction study for identification and classification of KN
     - [Gregory S.H Paek](https://github.com/SilverRon/7DT-SED-Classifier), under construction
 
-### AGN
+### Supermassive Black Holes and AGN
 - [Kim et al. 2021](https://ui.adsabs.harvard.edu/abs/2021JKAS...54...37K/abstract): SPHEREx + Optical observation strategy for AGN research
 
-### Galaxy Cluster Catalogs
+### Galaxy Evolution
 
-#### All-sky galaxy cluster catalogs
+#### Photometric Redshifts
+- Prediction study is under way in this repo.
+#### Galaxy Cluster Catalogs
+##### All-sky galaxy cluster catalogs
 - [Galaxy clusters from KiDS DR2](https://ui.adsabs.harvard.edu/abs/2017A%26A...598A.107R/abstract)
     - 1,858 candidates cluster at $0 < z < 0.7$ over an area of $114 deg^{2}$ from KiDS ESO-DR2
     - based on galaxy overdensities using Optimal Filtering technique
@@ -34,6 +46,25 @@
     - 47,600 cluster from photometric data at $0.025 < z < 0.3$
 
 
+#### Physical Parameters from SED fitting
+- Prdiction study by S.K. Lee, to be updated
+
+
+### Cosmology
+- To be updated
+
+### Stellar Population
+- To be updated
+
+### Transients
+- To be updated
+
+### Solar System
+- To be updated
+
+### Exoplanet
+- To be updated
+
 ---
 
 ## 7DS Forecast
@@ -41,7 +72,7 @@ Details will be updated soon.
 - photo-z estimates that will be observed in 7DS and synergy with other upcoming surveys
 - galaxy survey metrics
 
-### Photometric redshift
+### Photometric Redshift
 #### Brief history on photometric redshift
 - Original idea from [Baum 1962](https://adsabs.harvard.edu/full/1962IAUS...15..390B) was to the measure of redshifts for elliptical galaxies in distant clusters
 - [Bolzonella et al. 2000](https://adsabs.harvard.edu/full/2000A%26A...363..476B)
@@ -52,6 +83,9 @@ Details will be updated soon.
 - [Photo-z as a special case of SED fitting, Walter et al. 2010](https://ui.adsabs.harvard.edu/abs/2011Ap%26SS.331....1W/abstract)
     - SED fitting overview
     - an unified framework for photo-z and physical parameters from SED fitting
+
+#### Model SEDs
+- [Saito et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494..199S/abstract)
 
 
 ## Synergy with Other Surveys

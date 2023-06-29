@@ -81,7 +81,7 @@ Details will be updated soon.
     - [ ] VIKING
 - [ ] Metrics of photometric redshifts
 - [ ] SED Analysis
-    [ ] photo-z indicators and power of 7DS medium band filter systems
+    - [ ] photo-z indicators and power of 7DS medium band filter systems
 - [ ] Astrophysical and Cosmological constraints by 7DS
     - [ ] # of sources
     - [ ] Fisher Matrix
@@ -120,12 +120,30 @@ Details will be updated soon.
         - 20B galaxies
 
 ## Euclid
+- [Euclid Definition Study Report](https://ui.adsabs.harvard.edu/abs/2011arXiv1110.3193L/abstract)
 
-- cosmological probes prediction
-    - [EC 2020](https://ui.adsabs.harvard.edu/abs/2020A%26A...642A.191E/abstract) (photo-z modeling)
-    - [EC 2020](https://ui.adsabs.harvard.edu/abs/2020A%26A...643A..70T/abstract) (clustering & weak lensing)
+- Euclid Collaboration
+    - [**Euclid preparation. I. The Euclid Wide Survey**](https://ui.adsabs.harvard.edu/abs/2022A%26A...662A.112E/abstract)
+    - [**Euclid preparation: II. The EUCLIDEMULATOR - a tool to compute the cosmology dependence of the nonlinear matter power spectrum**](https://ui.adsabs.harvard.edu/abs/2019MNRAS.484.5509E/abstract)
+    - [**Euclid preparation. III. Galaxy cluster detection in the wide photometric survey, performance and algorithm selection**](https://ui.adsabs.harvard.edu/abs/2019A%26A...627A..23E/abstract)
+    - [Euclid preparation. IV. Impact of undetected galaxies on weak-lensing shear measurements](https://ui.adsabs.harvard.edu/abs/2019A%26A...627A..59E/abstract)
+    - [Euclid preparation. V. Predicted yield of redshift 7 < z < 9 quasars from the wide survey](https://ui.adsabs.harvard.edu/abs/2019A%26A...631A..85E/abstract)
+    - [**Euclid preparation. VI. Verifying the performance of cosmic shear experiments**](https://ui.adsabs.harvard.edu/abs/2020A%26A...635A.139E/abstract)
+    - [**Euclid preparation. VII. Forecast validation for Euclid cosmological probes**](https://ui.adsabs.harvard.edu/abs/2020A%26A...642A.191E/abstract)
+    - [**Euclid preparation. VIII. The Complete Calibration of the Colour-Redshift Relation survey: VLT/KMOS observations and data release**](https://ui.adsabs.harvard.edu/abs/2020A%26A...642A.192E/abstract)
+    - [Euclid preparation: IX. EuclidEmulator2 - power spectrum emulation with massive neutrinos and self-consistent dark energy perturbations](https://ui.adsabs.harvard.edu/abs/2021MNRAS.505.2840E/abstract)
+    - [**Euclid preparation. X. The Euclid photometric-redshift challenge**](https://ui.adsabs.harvard.edu/abs/2020A%26A...644A..31E/abstract)
+    - [**Euclid preparation. XI. Mean redshift determination from galaxy redshift probabilities for cosmic shear tomography**](https://ui.adsabs.harvard.edu/abs/2021A%26A...647A.117E/abstract)
+    - [**Euclid preparation. XII. Optimizing the photometric sample of the Euclid survey for galaxy clustering and galaxy-galaxy lensing analyses**](https://ui.adsabs.harvard.edu/abs/2021A%26A...655A..44E/abstract)
+    - [Euclid preparation. XIII. Forecasts for galaxy morphology with the Euclid Survey using deep generative models](https://ui.adsabs.harvard.edu/abs/2022A%26A...657A..90E/abstract)
+    - [**Euclid Preparation. XIV. The Complete Calibration of the Color-Redshift Relation (C3R2) Survey: Data Release 3**](https://ui.adsabs.harvard.edu/abs/2021ApJS..256....9S/abstract)
+    - [Euclid preparation. XV. Forecasting cosmological constraints for the Euclid and CMB joint analysis](https://ui.adsabs.harvard.edu/abs/2022A%26A...657A..91E/abstract)
+    - [Euclid preparation. XVI. Exploring the ultra-low surface brightness Universe with Euclid/VIS](https://ui.adsabs.harvard.edu/abs/2022A%26A...657A..92E/abstract)
+    - [**Euclid preparation. XVIII. The NISP photometric system**](https://ui.adsabs.harvard.edu/abs/2022A%26A...662A..92E/abstract)
+    - [**Euclid preparation. XIX. Impact of magnification on photometric galaxy clustering**](https://ui.adsabs.harvard.edu/abs/2022A%26A...662A..93E/abstract)
+- Survey Prediction
     - [Sartoris et al. 2015](https://ui.adsabs.harvard.edu/abs/2016MNRAS.459.1764S/abstract) (galaxy cluster)
-- [overview](https://arxiv.org/abs/1110.3193)
+
 
 
 ## SPHEREx
